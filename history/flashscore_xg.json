@@ -28410,6 +28410,22 @@
    "xa_home": 0.28,
    "xa_away": 1.19
   },
+  "19736774": {
+   "mid": "UqJrHjbM",
+   "date": "2026-11-01",
+   "home": "Sporting Braga",
+   "away": "Famalicão",
+   "xg_home": 1.71,
+   "xg_away": 0.16,
+   "big_chances_home": 3.0,
+   "big_chances_away": 0.0,
+   "box_touches_home": 29.0,
+   "box_touches_away": 3.0,
+   "xgot_home": 1.87,
+   "xgot_away": 0.04,
+   "xa_home": 1.18,
+   "xa_away": 0.12
+  },
   "19736775": {
    "mid": "dWKzJCT9",
    "date": "2026-11-01",
@@ -29513,6 +29529,22 @@
    "xgot_away": 1.18,
    "xa_home": 0.59,
    "xa_away": 0.65
+  },
+  "19736844": {
+   "mid": "jcAOmXaB",
+   "date": "2026-08-17",
+   "home": "Casa Pia",
+   "away": "Benfica",
+   "xg_home": 0.17,
+   "xg_away": 2.84,
+   "big_chances_home": 0.0,
+   "big_chances_away": 5.0,
+   "box_touches_home": 6.0,
+   "box_touches_away": 56.0,
+   "xgot_home": 0.0,
+   "xgot_away": 4.66,
+   "xa_home": 0.12,
+   "xa_away": 1.83
   },
   "19736845": {
    "mid": "rX6GkgVb",
