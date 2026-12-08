@@ -35466,6 +35466,22 @@
    "xa_home": 0.95,
    "xa_away": 0.19
   },
+  "19778790": {
+   "mid": "KU7VDHIi",
+   "date": "2026-12-04",
+   "home": "Al Nassr",
+   "away": "Al-Qadsiah",
+   "xg_home": 3.19,
+   "xg_away": 1.17,
+   "big_chances_home": 6.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 44.0,
+   "box_touches_away": 23.0,
+   "xgot_home": 1.77,
+   "xgot_away": 0.11,
+   "xa_home": 2.17,
+   "xa_away": 1.0
+  },
   "19778792": {
    "mid": "hOFqjEQp",
    "date": "2026-12-04",
@@ -35497,6 +35513,22 @@
    "xgot_away": 0.0,
    "xa_home": 2.3,
    "xa_away": 0.41
+  },
+  "19778799": {
+   "mid": "Cr1QHQJP",
+   "date": "2026-12-04",
+   "home": "Al Ahli",
+   "away": "Al Faisaly",
+   "xg_home": 3.13,
+   "xg_away": 0.92,
+   "big_chances_home": 4.0,
+   "big_chances_away": 2.0,
+   "box_touches_home": 22.0,
+   "box_touches_away": 10.0,
+   "xgot_home": 1.99,
+   "xgot_away": 0.51,
+   "xa_home": 0.48,
+   "xa_away": 0.53
   },
   "19867907": {
    "mid": "z3DVyOC4",
@@ -35993,6 +36025,22 @@
    "xgot_away": 0.96,
    "xa_home": 0.33,
    "xa_away": 0.94
+  },
+  "19889066": {
+   "mid": "ULQr68tg",
+   "date": "2026-12-04",
+   "home": "Al Nasr",
+   "away": "Shabab Al Ahli Dubai",
+   "xg_home": 1.43,
+   "xg_away": 0.59,
+   "big_chances_home": 1.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 24.0,
+   "box_touches_away": 12.0,
+   "xgot_home": 0.09,
+   "xgot_away": 1.16,
+   "xa_home": 0.68,
+   "xa_away": 0.44
   },
   "19902643": {
    "mid": "rP4cBDo4",
