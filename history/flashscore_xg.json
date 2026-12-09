@@ -6713,6 +6713,22 @@
    "xa_home": 1.2,
    "xa_away": 1.06
   },
+  "19621706": {
+   "mid": "xvqaKIXb",
+   "date": "2026-12-02",
+   "home": "Palmeiras",
+   "away": "Coritiba",
+   "xg_home": 2.2,
+   "xg_away": 0.13,
+   "big_chances_home": 2.0,
+   "big_chances_away": 0.0,
+   "box_touches_home": 42.0,
+   "box_touches_away": 6.0,
+   "xgot_home": 1.07,
+   "xgot_away": 0.45,
+   "xa_home": 1.26,
+   "xa_away": 0.19
+  },
   "19621710": {
    "mid": "OzJP5JI5",
    "date": "2026-11-24",
@@ -36121,6 +36137,38 @@
    "xgot_away": 0.47,
    "xa_home": 0.49,
    "xa_away": 0.4
+  },
+  "19902651": {
+   "mid": "nJ6g9shT",
+   "date": "2026-12-05",
+   "home": "Cruz Azul",
+   "away": "Toluca",
+   "xg_home": 1.44,
+   "xg_away": 0.69,
+   "big_chances_home": 3.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 20.0,
+   "box_touches_away": 12.0,
+   "xgot_home": 2.1,
+   "xgot_away": 0.34,
+   "xa_home": 1.16,
+   "xa_away": 0.39
+  },
+  "19902653": {
+   "mid": "vg3oB3NG",
+   "date": "2026-12-02",
+   "home": "Toluca",
+   "away": "Cruz Azul",
+   "xg_home": 1.44,
+   "xg_away": 2.2,
+   "big_chances_home": 3.0,
+   "big_chances_away": 2.0,
+   "box_touches_home": 11.0,
+   "box_touches_away": 18.0,
+   "xgot_home": 1.68,
+   "xgot_away": 0.99,
+   "xa_home": 0.38,
+   "xa_away": 1.06
   },
   "19902654": {
    "mid": "rkhP3LFj",
