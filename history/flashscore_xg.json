@@ -35018,6 +35018,22 @@
    "xa_home": 0.94,
    "xa_away": 2.35
   },
+  "19778755": {
+   "mid": "QDaBV7XP",
+   "date": "2026-12-07",
+   "home": "Abha",
+   "away": "Al Kholood",
+   "xg_home": 0.87,
+   "xg_away": 0.97,
+   "big_chances_home": 2.0,
+   "big_chances_away": 2.0,
+   "box_touches_home": 17.0,
+   "box_touches_away": 14.0,
+   "xgot_home": 1.23,
+   "xgot_away": 1.72,
+   "xa_home": 0.87,
+   "xa_away": 0.76
+  },
   "19778756": {
    "mid": "vynUz395",
    "date": "2026-10-24",
@@ -35482,6 +35498,22 @@
    "xa_home": 0.95,
    "xa_away": 0.19
   },
+  "19778788": {
+   "mid": "px9vfNRI",
+   "date": "2026-12-05",
+   "home": "Al Riyadh",
+   "away": "Al Hazm",
+   "xg_home": 1.32,
+   "xg_away": 2.12,
+   "big_chances_home": 3.0,
+   "big_chances_away": 4.0,
+   "box_touches_home": 21.0,
+   "box_touches_away": 24.0,
+   "xgot_home": 1.86,
+   "xgot_away": 3.31,
+   "xa_home": 1.25,
+   "xa_away": 0.5
+  },
   "19778790": {
    "mid": "KU7VDHIi",
    "date": "2026-12-04",
@@ -35529,6 +35561,22 @@
    "xgot_away": 0.0,
    "xa_home": 2.3,
    "xa_away": 0.41
+  },
+  "19778797": {
+   "mid": "Gvj4ArCa",
+   "date": "2026-12-05",
+   "home": "Al-Fayha",
+   "away": "Al Fateh",
+   "xg_home": 1.51,
+   "xg_away": 1.0,
+   "big_chances_home": 4.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 27.0,
+   "box_touches_away": 23.0,
+   "xgot_home": 2.04,
+   "xgot_away": 1.17,
+   "xa_home": 0.73,
+   "xa_away": 0.99
   },
   "19778799": {
    "mid": "Cr1QHQJP",
@@ -36153,6 +36201,22 @@
    "xgot_away": 0.34,
    "xa_home": 1.16,
    "xa_away": 0.39
+  },
+  "19902652": {
+   "mid": "lnuBRO7c",
+   "date": "2026-12-06",
+   "home": "Guadalajara",
+   "away": "Monterrey",
+   "xg_home": 1.2,
+   "xg_away": 0.13,
+   "big_chances_home": 2.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 20.0,
+   "box_touches_away": 7.0,
+   "xgot_home": 1.38,
+   "xgot_away": 0.22,
+   "xa_home": 0.92,
+   "xa_away": 0.15
   },
   "19902653": {
    "mid": "vg3oB3NG",
