@@ -1697,6 +1697,22 @@
    "xa_home": 1.59,
    "xa_away": 0.88
   },
+  "19433757": {
+   "mid": "U7x22qHd",
+   "date": "2026-05-02",
+   "home": "Eintracht Frankfurt",
+   "away": "Hamburger SV",
+   "xg_home": 0.65,
+   "xg_away": 0.62,
+   "big_chances_home": 1.0,
+   "big_chances_away": 1.0,
+   "box_touches_home": 23.0,
+   "box_touches_away": 18.0,
+   "xgot_home": 1.35,
+   "xgot_away": 1.15,
+   "xa_home": 0.65,
+   "xa_away": 0.6
+  },
   "19433767": {
    "mid": "lAY0BaHO",
    "date": "2026-05-10",
@@ -1712,6 +1728,22 @@
    "xgot_away": 0.94,
    "xa_home": 1.11,
    "xa_away": 0.79
+  },
+  "19433774": {
+   "mid": "0l2JTtXh",
+   "date": "2026-05-16",
+   "home": "Bayer 04 Leverkusen",
+   "away": "Hamburger SV",
+   "xg_home": 3.28,
+   "xg_away": 1.79,
+   "big_chances_home": 6.0,
+   "big_chances_away": 3.0,
+   "box_touches_home": 53.0,
+   "box_touches_away": 25.0,
+   "xgot_home": 2.45,
+   "xgot_away": 0.88,
+   "xa_home": 3.75,
+   "xa_away": 2.11
   },
   "19433779": {
    "mid": "GphrOx1U",
@@ -28009,6 +28041,38 @@
    "xgot_away": 0.09,
    "xa_home": 0.59,
    "xa_away": 0.42
+  },
+  "19735091": {
+   "mid": "QLPayD23",
+   "date": "2026-12-06",
+   "home": "Schalke 04",
+   "away": "Borussia Dortmund",
+   "xg_home": 1.42,
+   "xg_away": 2.18,
+   "big_chances_home": 3.0,
+   "big_chances_away": 3.0,
+   "box_touches_home": 29.0,
+   "box_touches_away": 19.0,
+   "xgot_home": 1.26,
+   "xgot_away": 1.17,
+   "xa_home": 1.09,
+   "xa_away": 1.42
+  },
+  "19735092": {
+   "mid": "fi2uPZ9C",
+   "date": "2026-12-05",
+   "home": "FC Union Berlin",
+   "away": "Hamburger SV",
+   "xg_home": 2.3,
+   "xg_away": 3.5,
+   "big_chances_home": 4.0,
+   "big_chances_away": 4.0,
+   "box_touches_home": 41.0,
+   "box_touches_away": 26.0,
+   "xgot_home": 1.4,
+   "xgot_away": 2.96,
+   "xa_home": 1.18,
+   "xa_away": 0.75
   },
   "19735099": {
    "mid": "rwbpGvRs",
